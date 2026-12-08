@@ -1,16 +1,27 @@
-### Hi there 👋
+# Hi there, I'm Sravya Mullapudi! 👋
 
-I'm Sravya Mullapudi, a passionate software developer.
+### Generative AI | Agentic AI | Machine Learning | Python Developer
 
-- 🔭 I’m currently exploring machine learning concepts and building projects with Python.
-- 🌱 I’m learning about data science and AI to expand my skills.
-- 👯 I’m open to collaborating on web development and machine learning projects.
-- 💬 Feel free to ask me anything about Python, HTML, CSS, or tech in general.
-- 📫 You can reach me at sravyamullapudi26@gmail.com or connect on https://www.linkedin.com/in/sravya-mullapudi-ab8087254/.
+I'm a Computer Science graduate specializing in **Artificial Intelligence and Data Science**, passionate about building intelligent AI applications and solving real-world problems using Generative AI, Agentic AI, and Machine Learning.
+
+- 🔭 Currently building AI-powered applications using **Generative AI and Agentic AI**.
+- 🌱 Exploring **LLMs, RAG, LangChain, LangGraph, MCP, Multi-Agent Systems, and AI Agents**.
+- 🤖 Interested in building intelligent AI agents, workflow automation, and real-world AI solutions.
+- 💻 Experienced in working with **Python, Machine Learning, Deep Learning, NLP, and Streamlit**.
+- 🚀 Working on projects like **ScamShield AI, WarrantyGuard AI, and Multi-Agent Resume Analyzer**.
+- 👯 Open to collaborating on Generative AI, Agentic AI, and Machine Learning projects.
+- 💬 Feel free to connect with me about Python, AI, Machine Learning, and Generative AI.
+- 📫 Reach me at: **sravyamullapudi26@gmail.com**
+- 🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/sravya-mullapudi/)
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I love experimenting with code and learning new technologies!
 
-Let's connect and create something awesome together! 🚀
+---
+
+### 🤝 Let's Connect!
+
+I'm always excited to learn, build, collaborate, and explore new technologies.
+
+**Let's connect and create something awesome together!** 🚀
 
 
 
